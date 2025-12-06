@@ -1,0 +1,10 @@
+{
+  "name": "dev-${localWorkspaceFolderBasename}",
+  "dockerComposeFile": "../podman/podman-compose.frontend.yml",
+  "service": "frontend",
+  "workspaceFolder": "/workspaces/app",
+  "updateRemoteUserUID": false,
+  "remoteEnv": {
+    "VSCODE_SERVER_DIR": "/vscode/vscode-server"
+  }
+}
